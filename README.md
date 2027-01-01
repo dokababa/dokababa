@@ -16,19 +16,17 @@
 ## 📊 · Daily Classic ML Dataset Spotlight &nbsp;·&nbsp; 
 
 <!-- DATASET_SPOTLIGHT_START -->
-| | **Air Quality (UCI)** |
+| | **MNIST Handwritten Digits** |
 |:--|:--|
-| 📁 Samples | 9,358 |
-| 🏷️ Features | 15 (CO, NOx, O3, humidity, temp…) |
-| 🎯 Classes | Continuous (pollutant concentration) |
-| 📅 Introduced | 2004–2005 · De Vito et al. |
-| 💡 Fun fact | Collected hourly by a multisensor device in an Italian city — popular for studying sensor drift in IoT applications |
+| 📁 Samples | 70,000 |
+| 🏷️ Features | 784 (28×28 pixels) |
+| 🎯 Classes | 10 (digits 0–9) |
+| 📅 Introduced | 1998 · LeCun et al. |
+| 💡 Fun fact | Trained on US census forms & high-school student writing; became the de-facto CNN benchmark for 20 years |
 
 ```
-Winter         █████░░░░░░░░░░░░░░░ 25%
-Spring         █████░░░░░░░░░░░░░░░ 25%
-Summer         █████░░░░░░░░░░░░░░░ 25%
-Autumn         █████░░░░░░░░░░░░░░░ 25%
+0-4            ██████████░░░░░░░░░░ 50%
+5-9            ██████████░░░░░░░░░░ 50%
 ```
 <!-- DATASET_SPOTLIGHT_END -->
 
